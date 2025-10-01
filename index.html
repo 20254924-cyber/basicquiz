@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiz Midterms</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #c0b5b5;
+            margin: 20px;
+            padding: 0;
+        }
+
+        table {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            border-collapse: collapse;
+            background-color: #929090;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        td {
+            padding: 10px;
+            vertical-align: top;
+        }
+
+        th {
+            text-align: left;
+            padding-bottom: 12px;
+        }
+
+        input[type="text"],
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin: 8px 0;
+        }
+
+        input[type="text"] {
+            width: 90%;
+            padding: 8px;
+            border: 1px solid #0c0c0c;
+            border-radius: 4px;
+            margin-left: 20px;
+        }
+
+        .question p {
+            font-weight: bold;
+            margin: 8px 0;
+        }
+
+        button {
+            background-color: #02ebdf;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background-color: #00e4f5;
+        }
+
+        .question-row {
+            background-color: #f9f9f9;
+            margin-bottom: 10px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<form>
+    <table>
+        
+        <tr class="question-row">
+            <td colspan="2">
+                <div class="question">
+                    <p>1. What are HTML tags?</p>
+                    <input type="text" name="html_tags">
+                </div>
+            </td>
+        </tr>
+        
+       
+        <tr class="question-row">
+            <td colspan="2">
+                <div class="question">
+                    <p>2. Whats the difference between HTML and HTML5?</p>
+                    <input type="text" name="html5">
+                </div>
+            </td>
+        </tr>
+
+       
+        <tr class="question-row">
+            <td colspan="2">
+                <div class="question">
+                    <p>3. Whats the basic structure of an HTML document?</p>
+                    <input type="text" name="structure">
+                </div>
+            </td>
+        </tr>
+
+        
+        <tr class="question-row">
+            <td colspan="2">
+                <div class="question">
+                    <p>4. Whats the difference between a tag and an element?</p>
+                    <input type="text" name="tag_and_element">
+                </div>
+            </td>
+        </tr>
+
+        
+        <tr class="question-row">
+            <td colspan="2">
+                <div class="question">
+                    <p>5. What is HTML?</p>
+                    <input type="radio" name="html" value=""> HTML describes the structure of a webpage<br>
+                    <input type="radio" name="html" value=""> HTML is the standard markup language mainly used to create web pages<br>
+                    <input type="radio" name="html" value=""> HTML consists of a set of elements that helps the browser how to view the content<br>
+                    <input type="radio" name="html" value=""> All of the mentioned<br>
+                </div>
+            </td>
+        </tr>
+
+       
+        <tr class="question-row">
+            <td colspan="2">
+                <div class="question">
+                    <p>6. Who is the father of HTML?</p>
+                    <input type="radio" name="html_father" value=""> Rasmus Lerdorf<br>
+                    <input type="radio" name="html_father" value=""> Tim Berners-Lee<br>
+                    <input type="radio" name="html_father" value=""> Brendan Eich<br>
+                    <input type="radio" name="html_father" value=""> Sergey Brin<br>
+                </div>
+            </td>
+        </tr>
+
+        
+        <tr class="question-row">
+            <td colspan="2">
+                <div class="question">
+                    <p>7. HTML stands for __________?</p>
+                    <input type="radio" name="html_stands_for" value=""> HyperText Markup Language<br>
+                    <input type="radio" name="html_stands_for" value=""> HyperText Machine Language<br>
+                    <input type="radio" name="html_stands_for" value=""> HyperText Marking Language<br>
+                    <input type="radio" name="html_stands_for" value=""> HighText Marking Language<br>
+                </div>
+            </td>
+        </tr>
+
+        
+        <tr class="question-row">
+            <td colspan="2">
+                <div class="question">
+                    <p>8. Which of the following is used to read an HTML page and render it?</p>
+                    <input type="radio" name="html_render" value=""> Web server<br>
+                    <input type="radio" name="html_render" value=""> Web network<br>
+                    <input type="radio" name="html_render" value=""> Web browser<br>
+                    <input type="radio" name="html_render" value=""> Web matrix<br>
+                </div>
+            </td>
+        </tr>
+
+       
+        <tr class="question-row">
+            <td colspan="2">
+                <div class="question">
+                    <p>9. Which of the following are valid HTML tags? (Check all that apply)</p>
+                    <input type="checkbox" name="html_tags_valid" value="html"> HTML<br>
+                    <input type="checkbox" name="html_tags_valid" value="head"> HEAD<br>
+                    <input type="checkbox" name="html_tags_valid" value="body"> BODY<br>
+                    <input type="checkbox" name="html_tags_valid" value="container"> CONTAINER<br>
+                </div>
+            </td>
+        </tr>
+
+       
+        <tr class="question-row">
+            <td colspan="2">
+                <div class="question">
+                    <p>10. Which of the following are HTML attributes? (Check all that apply)</p>
+                    <input type="checkbox" name="html_attributes" value="class"> class<br>
+                    <input type="checkbox" name="html_attributes" value="id"> id<br>
+                    <input type="checkbox" name="html_attributes" value="style"> style<br>
+                    <input type="checkbox" name="html_attributes" value="element"> element<br>
+                </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" style="text-align:center;">
+                <button type="submit">Submit Quiz</button>
+            </td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>
